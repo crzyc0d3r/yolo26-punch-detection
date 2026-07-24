@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# data + training artifacts
+datasets/
+runs/
+predictions/
+*.pt
+
+# secrets
+.env
+.comet.config
+
+.DS_Store

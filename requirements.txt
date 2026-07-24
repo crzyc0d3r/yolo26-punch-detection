@@ -1,0 +1,7 @@
+ultralytics>=8.4.0
+roboflow>=1.2.14
+supervision>=0.27.0
+comet-ml>=3.56.0
+python-dotenv>=1.2.1
+matplotlib>=3.8.0
+pillow>=10.0.0
